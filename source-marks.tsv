@@ -387,14 +387,12 @@ frame	side	column	after	kind	form	position	certainty	ink	canvas
 18	L	L06	11	small-note	十五冊鈔本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p18
 18	L	L07	0	emphasis	朱斜線	above	seen	red	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p18
 18	L	L07	5	small-note	一冊古鈔本題籤云四藥頭有秀抑傳	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p18
-18	L	L07	32	source-stop	墨圈	right	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p18
 18	L	L08	6	small-note	三卷刻本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p18
 18	L	L09	6	small-note	六冊刊本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p18
 18	L	L10	8	small-note	三冊元文二年刊本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p18
 18	L	L11	7	small-note	十冊元祿乙亥鏤本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p18
 19	R	R01	0	small-note	冬□	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p19
 19	R	R01	7	small-note	四冊享保十九年刊本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p19
-19	R	R01	18	source-stop	墨圈	right	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p19
 19	R	R02	6	small-note	四冊鈔本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p19
 19	R	R03	6	small-note	二冊天明丁未刻本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p19
 19	R	R04	0	source-circle	墨圈	above	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p19
@@ -421,7 +419,6 @@ frame	side	column	after	kind	form	position	certainty	ink	canvas
 20	R	R03	7	small-note	九冊寬政壬子刊本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p20
 20	R	R04	0	source-circle	墨圈	above	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p20
 20	R	R04	7	small-note	五冊安永甲午刊本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p20
-20	R	R04	19	source-stop	墨圈	right	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p20
 20	R	R05	6	small-note	二冊天明七年刊本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p20
 20	R	R06	8	small-note	廿七冊元祿八年刊本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p20
 20	R	R07	10	small-note	五冊享保七年刻本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p20
@@ -432,7 +429,6 @@ frame	side	column	after	kind	form	position	certainty	ink	canvas
 20	L	L03	0	source-circle	墨圈	above	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p20
 20	L	L03	0	emphasis	朱斜線	above	seen	red	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p20
 20	L	L03	9	small-note	一冊建武元年寫本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p20
-20	L	L03	20	source-stop	墨圈	right	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p20
 20	L	L04	0	emphasis	朱斜線	above	seen	red	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p20
 20	L	L04	9	small-note	一冊鈔本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p20
 20	L	L05	0	emphasis	朱斜線	above	seen	red	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p20
@@ -465,7 +461,6 @@ frame	side	column	after	kind	form	position	certainty	ink	canvas
 22	L	L07	6	small-note	一冊鈔本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p22
 22	L	L08	0	emphasis	朱斜線	above	seen	red	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p22
 22	L	L08	7	small-note	一冊末頁題享祿第四春二月十六日典藥頭卅三代親康秘傳	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p22
-22	L	L08	18	source-stop	墨圈	right	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p22
 22	L	L09	0	emphasis	朱斜線	above	seen	red	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p22
 22	L	L09	9	small-note	一冊卷尾題右之書東幕作也	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p22
 22	L	L10	0	emphasis	朱斜線	above	seen	red	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p22
@@ -480,7 +475,6 @@ frame	side	column	after	kind	form	position	certainty	ink	canvas
 23	R	R08	5	small-note	一冊楷鈔本无題名	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p23
 23	R	R09	9	small-note	一冊卷末題中條帶刀所用	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p23
 23	R	R10	6	small-note	一冊寬永五年抄本楷	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p23
-23	R	R10	11	source-stop	墨圈	right	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p23
 23	R	R11	6	small-note	一冊元保二年抄本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p23
 23	L	L01	7	small-note	一冊寬文戊申楷刊本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p23
 23	L	L02	0	source-circle	墨圈	above	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p23
@@ -519,7 +513,6 @@ frame	side	column	after	kind	form	position	certainty	ink	canvas
 24	L	L07	8	small-note	一冊鈔本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p24
 24	L	L08	6	small-note	二冊享和壬戌刊本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p24
 24	L	L09	11	small-note	一冊万治二年鈔本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p24
-24	L	L09	27	source-stop	墨圈	right	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p24
 24	L	L10	6	small-note	二冊慶長廿九年鈔本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p24
 24	L	L11	7	small-note	抄本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p24
 25	L	L02	0	source-circle	墨圈	above	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p25
@@ -544,7 +537,6 @@ frame	side	column	after	kind	form	position	certainty	ink	canvas
 26	R	R01	6	small-note	一冊寬文十三年刊本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p26
 26	R	R02	0	source-circle	墨圈	above	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p26
 26	R	R02	0	small-note	延年要鈔	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p26
-26	R	R02	5	source-stop	墨圈	right	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p26
 26	L	L02	0	emphasis	朱斜線	above	seen	red	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p26
 26	L	L02	6	small-note	一冊古寫本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p26
 26	L	L03	0	emphasis	朱斜線	above	seen	red	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p26
@@ -584,7 +576,6 @@ frame	side	column	after	kind	form	position	certainty	ink	canvas
 27	L	L06	6	small-note	一冊寬政己未刊本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p27
 27	L	L07	6	small-note	一冊享和癸亥刊本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p27
 27	L	L08	6	small-note	一冊寬政己未刊本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p27
-27	L	L08	20	source-stop	墨圈	right	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p27
 27	L	L09	6	small-note	一冊寬政戊午刊本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p27
 27	L	L10	6	small-note	一冊抄本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p27
 28	R	R01	6	small-note	一冊享和癸亥刊本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p28
@@ -593,7 +584,6 @@ frame	side	column	after	kind	form	position	certainty	ink	canvas
 28	L	L01	7	small-note	五冊元龜三年古寫本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p28
 28	L	L04	0	emphasis	朱斜線	above	seen	red	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p28
 30	L	L01	0	small-note	以下ハ醫書ニアラズ	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p30
-30	L	L01	5	source-stop	墨圈	right	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p30
 30	L	L02	8	small-note	一冊貞享丁卯刊	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p30
 30	L	L03	6	small-note	十冊貞享戊辰刊本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p30
 30	L	L04	6	small-note	四冊寶曆庚辰刊本	inline	seen	black	https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005182/canvas/p30

@@ -2,13 +2,12 @@
   "title": "本朝醫書目錄（京都大學 RB00005182）",
   "creator": "Chu, Chen-Yu",
   "orcid": "https://orcid.org/0009-0003-9738-6914",
-  "doi": "10.5281/zenodo.24727742",
-  "version": "0.1.0",
+  "doi": "10.5281/zenodo.24733358",
+  "version": "0.1.1",
   "historical_author": "多紀元簡（櫟窓；Taki Motoyasu，1755–1810）",
   "historical_editor": null,
   "publication_date": "2026-12-02",
   "source": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00005182",
-  "iiif": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00005182/manifest.json",
   "source_sha256": "a7aec8b79c13aa0c6f8b45234612af5f3469d400777e17fd395c6c4b79cb3158",
   "coverage": {
     "frames": 32,
@@ -5963,7 +5962,7 @@
             {
               "id": "L07",
               "kind": "kana-body",
-              "text": "藥種論一卷不著撰人名氏#上眉另有紅黑並列短筆，細字「四藥頭」待核",
+              "text": "藥種論一卷不著撰人名氏",
               "marks": [
                 {
                   "after": 0,
@@ -5980,17 +5979,14 @@
                   "position": "inline",
                   "certainty": "seen",
                   "ink": "black"
-                },
-                {
-                  "after": 32,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "上眉另有紅黑並列短筆，細字「四藥頭」待核。"
+                }
+              ]
             },
             {
               "id": "L08",
@@ -6077,7 +6073,7 @@
             {
               "id": "R01",
               "kind": "kana-body",
-              "text": "一木堂藥選五卷香川修德撰#署名有塗痕",
+              "text": "一木堂藥選五卷香川修德撰",
               "marks": [
                 {
                   "after": 0,
@@ -6094,17 +6090,14 @@
                   "position": "inline",
                   "certainty": "seen",
                   "ink": "black"
-                },
-                {
-                  "after": 18,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "署名有塗痕。"
+                }
+              ]
             },
             {
               "id": "R02",
@@ -6509,7 +6502,7 @@
             {
               "id": "R04",
               "kind": "kana-body",
-              "text": "傷寒名數解五卷中西惟忠#題上黑圈有劃銷",
+              "text": "傷寒名數解五卷中西惟忠",
               "marks": [
                 {
                   "after": 0,
@@ -6526,17 +6519,14 @@
                   "position": "inline",
                   "certainty": "seen",
                   "ink": "black"
-                },
-                {
-                  "after": 19,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "題上黑圈有劃銷。"
+                }
+              ]
             },
             {
               "id": "R05",
@@ -6643,7 +6633,7 @@
             {
               "id": "L03",
               "kind": "kana-body",
-              "text": "傳勞二十五灸法一卷僧戒□寶#署名中段墨塗",
+              "text": "傳勞二十五灸法一卷僧戒□寶",
               "marks": [
                 {
                   "after": 0,
@@ -6668,20 +6658,16 @@
                   "position": "inline",
                   "certainty": "seen",
                   "ink": "black"
-                },
-                {
-                  "after": 20,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
                 }
               ],
               "uncertainties": [
                 {
                   "after": 11,
                   "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": null,
+                  "reason": "署名中段墨塗。"
                 }
               ]
             },
@@ -7194,7 +7180,7 @@
             {
               "id": "L08",
               "kind": "kana-body",
-              "text": "口中針秘傳一卷#上眉有並列二三角記號",
+              "text": "口中針秘傳一卷",
               "marks": [
                 {
                   "after": 0,
@@ -7211,17 +7197,14 @@
                   "position": "inline",
                   "certainty": "seen",
                   "ink": "black"
-                },
-                {
-                  "after": 18,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "上眉有並列二三角記號。"
+                }
+              ]
             },
             {
               "id": "L09",
@@ -7436,7 +7419,7 @@
             {
               "id": "R10",
               "kind": "kana-body",
-              "text": "棟骨□陰一卷#中段墨塗",
+              "text": "棟骨□陰一卷",
               "marks": [
                 {
                   "after": 6,
@@ -7445,20 +7428,16 @@
                   "position": "inline",
                   "certainty": "seen",
                   "ink": "black"
-                },
-                {
-                  "after": 11,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
                 }
               ],
               "uncertainties": [
                 {
                   "after": 2,
                   "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": null,
+                  "reason": "中段墨塗。"
                 }
               ]
             },
@@ -8032,7 +8011,7 @@
             {
               "id": "L09",
               "kind": "kana-body",
-              "text": "清眼流眼目秘傳醫書一卷不著撰人名氏#上眉並列二三角記號",
+              "text": "清眼流眼目秘傳醫書一卷不著撰人名氏",
               "marks": [
                 {
                   "after": 11,
@@ -8041,17 +8020,14 @@
                   "position": "inline",
                   "certainty": "seen",
                   "ink": "black"
-                },
-                {
-                  "after": 27,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "上眉並列二三角記號。"
+                }
+              ]
             },
             {
               "id": "L10",
@@ -8456,7 +8432,7 @@
             {
               "id": "R02",
               "kind": "kana-body",
-              "text": "#此題朱書",
+              "text": "",
               "marks": [
                 {
                   "after": 0,
@@ -8473,17 +8449,14 @@
                   "position": "inline",
                   "certainty": "seen",
                   "ink": "black"
-                },
-                {
-                  "after": 5,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "此題朱書。"
+                }
+              ]
             }
           ],
           "observations": []
@@ -9054,7 +9027,7 @@
             {
               "id": "L08",
               "kind": "kana-body",
-              "text": "麻疹方訣二卷長島□養三述#「長島」下墨塗",
+              "text": "麻疹方訣二卷長島□養三述",
               "marks": [
                 {
                   "after": 6,
@@ -9063,20 +9036,16 @@
                   "position": "inline",
                   "certainty": "seen",
                   "ink": "black"
-                },
-                {
-                  "after": 20,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
                 }
               ],
               "uncertainties": [
                 {
                   "after": 8,
                   "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": null,
+                  "reason": "「長島」下墨塗。"
                 }
               ]
             },
@@ -9364,7 +9333,7 @@
             {
               "id": "L01",
               "kind": "kana-body",
-              "text": "#朱筆分界",
+              "text": "",
               "marks": [
                 {
                   "after": 0,
@@ -9373,17 +9342,14 @@
                   "position": "inline",
                   "certainty": "seen",
                   "ink": "black"
-                },
-                {
-                  "after": 5,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "朱筆分界。"
+                }
+              ]
             },
             {
               "id": "L02",
@@ -9549,5 +9515,6 @@
       ],
       "limitations": []
     }
-  ]
+  ],
+  "iiif": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00005182/manifest.json"
 }

@@ -9,12 +9,12 @@ Honchō isho mokuroku is a late Edo manuscript catalogue of medical literature c
 | 檔案 | 用途 |
 | --- | --- |
 | [第 1 冊](volume-1-with-source-stops.txt) | 帶可辨原書句讀的正文閱讀版 |
-| [第 1 冊](volume-1.txt) | 含原註的逐欄書名與正文純文字，供檢索 |
+| [第 1 冊](volume-1.txt) | 含版心等獨立欄位的純文字，供檢索 |
 | [JSON](honcho-isho-mokuroku.json)、[TEI XML](honcho-isho-mokuroku.tei.xml) | 依館方影幅、書面與欄定位，保留註記 |
 | [標記表](source-marks.tsv) | 依類別、字位及可辨墨色查讀標記 |
 | [讀者須知](NOTES.md)、[方法](METHODS.md)、[權利](RIGHTS.md) | 掌握來源、讀法與覆核範圍 |
 | [引用](CITATION.cff)、[檔案完整性清單](SHA256SUMS) | 引用並核對固定版本 |
 
-整理者為曲宸宇（Chen-Yu Chu，ORCID 0009-0003-9738-6914）。固定封存為 [DOI 10.5281/zenodo.24727742](https://doi.org/10.5281/zenodo.24727742)。
+整理者為曲宸宇（Chen-Yu Chu，ORCID 0009-0003-9738-6914）。固定封存為 [DOI 10.5281/zenodo.24733358](https://doi.org/10.5281/zenodo.24733358)。
 
 [館方目錄](https://rmda.kulib.kyoto-u.ac.jp/item/rb00005182) · [IIIF 1](https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00005182/manifest.json)
