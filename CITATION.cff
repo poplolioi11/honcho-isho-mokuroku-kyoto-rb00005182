@@ -1,0 +1,43 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Cite the archived release and identify the source canvas and column.",
+  "type": "dataset",
+  "title": "本朝醫書目錄（京都大學藏本）轉錄 / Honchō isho mokuroku (Catalogue of Japanese Medical Books): Transcription",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "version": "0.1.0",
+  "date-released": "2026-12-02",
+  "repository-code": "https://github.com/poplolioi11/honcho-isho-mokuroku-kyoto-rb00005182",
+  "url": "https://github.com/poplolioi11/honcho-isho-mokuroku-kyoto-rb00005182",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "日本醫學史",
+    "History of Japanese Medicine",
+    "醫籍目錄",
+    "Medical Bibliography",
+    "古籍",
+    "Historical Books",
+    "書籍史",
+    "Book History",
+    "江戶時代",
+    "Edo Period",
+    "漢文",
+    "Classical Chinese",
+    "日本醫學",
+    "Japanese Medicine",
+    "朝鮮醫書",
+    "Korean Medical Books",
+    "本朝醫書目錄",
+    "Honchō isho mokuroku",
+    "多紀元簡",
+    "Taki Motoyasu"
+  ],
+  "doi": "10.5281/zenodo.24727742"
+}
